@@ -41,9 +41,12 @@ takes over.
 
 ## Data
 
-The configuration, the panel password and the history are in the add-on's
-`/data` and go into Home Assistant's backups. The add-on stops for the
-backup, so that the history database is consistent.
+The configuration (`config.yaml`), the panel passwords (`auth.json`), the
+history (`history.db`) and profiles of your own (`profiles/`) are in the
+add-on's folder: `/addon_configs/<slug>_heliodash/` in File editor, Samba
+and VS Code. Restart the add-on after editing `config.yaml` by hand. They go
+into Home Assistant's backups; the add-on stops for the backup, so that the
+history database is consistent.
 
 ## More
 

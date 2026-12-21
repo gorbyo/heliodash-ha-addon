@@ -1,7 +1,7 @@
 name: HelioDash
 # The add-on runs the HelioDash image of this version: bump it with each
 # HelioDash release.
-version: "0.12.0"
+version: "0.12.1"
 slug: heliodash
 description: >-
   Local solar dashboard and MQTT bridge for inverters, batteries and meters
@@ -33,6 +33,11 @@ host_dbus: true
 # broker of its own.
 services:
   - mqtt:want
+# config.yaml, auth.json, history.db and profiles/ live here, at /config in
+# the add-on: File editor, Samba and VS Code see it as /addon_configs/<slug>.
+map:
+  - type: addon_config
+    read_only: false
 # history.db is SQLite in WAL mode: stop the add-on for a consistent backup.
 backup: cold
 options: {}

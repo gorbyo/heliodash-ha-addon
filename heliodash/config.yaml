@@ -1,7 +1,7 @@
 name: HelioDash
 # The add-on runs the HelioDash image of this version: bump it with each
 # HelioDash release.
-version: "0.12.1"
+version: "0.13.0"
 slug: heliodash
 description: >-
   Local solar dashboard and MQTT bridge for inverters, batteries and meters
@@ -25,6 +25,8 @@ panel_admin: false
 ports:
   8080/tcp: 8080
 watchdog: http://[HOST]:[PORT:8080]/healthz
+# Home Assistant's WebSocket API, for the dashboard HelioDash keeps there.
+homeassistant_api: true
 # Serial adapters (USB to RS485, CH340, ...) under /dev/serial/by-id.
 uart: true
 # Bluetooth BMS through the host's BlueZ.

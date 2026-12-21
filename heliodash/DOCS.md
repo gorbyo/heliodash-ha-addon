@@ -32,6 +32,15 @@ Home Assistant offers, such as the Mosquitto add-on, with that add-on's
 credentials. Nothing needs to be set. A broker named in **Settings → MQTT**
 takes over.
 
+## Dashboard
+
+In **HA config** an administrator can create a dashboard in Home Assistant,
+*Solar station*, with a view of the system and of each device. HelioDash
+uses the entity IDs Home Assistant has, and keeps the dashboard up to date
+while its panel is open. Changes made to it in Home Assistant are
+overwritten: for a dashboard of your own, take a copy of it. Deleting it in
+Home Assistant stops the updates.
+
 ## Connecting the inverter
 
 - **USB to RS485 adapter** plugged into the Home Assistant host: use its

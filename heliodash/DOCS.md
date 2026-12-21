@@ -21,9 +21,10 @@ without settings or controls. This needs Supervisor 2026.10.4 or later;
 with an older one every user is a guest.
 
 The panel is also on port 8080, for a phone or a browser outside Home
-Assistant. There it asks for HelioDash's own password, set by the first
-visitor, so open it and set the password soon, or turn the port off in the
-add-on's **Network** settings.
+Assistant. There it asks for HelioDash's own password. An administrator
+sets it from the sidebar, in **Settings → General**; until then port 8080
+refuses logins. Turn the port off in the add-on's **Network** settings when
+the sidebar is enough.
 
 ## MQTT
 

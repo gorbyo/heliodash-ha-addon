@@ -44,7 +44,18 @@ takes over.
 The configuration (`config.yaml`), the panel passwords (`auth.json`), the
 history (`history.db`) and profiles of your own (`profiles/`) are in the
 add-on's folder: `/addon_configs/<slug>_heliodash/` in File editor, Samba
-and VS Code. Restart the add-on after editing `config.yaml` by hand. They go
+and VS Code. Restart the add-on after editing `config.yaml` by hand.
+
+The Studio Code Server (VS Code) add-on shows only Home Assistant's own
+`/config` in its file tree. Open the folder with **File → Open Folder →
+`/addon_configs/`**, or from its terminal:
+
+```
+ls /addon_configs/
+code /addon_configs/*_heliodash/config.yaml
+```
+
+The SSH add-ons see it at the same path. They go
 into Home Assistant's backups; the add-on stops for the backup, so that the
 history database is consistent.
 

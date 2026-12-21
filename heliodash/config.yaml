@@ -1,7 +1,7 @@
 name: HelioDash
 # The add-on runs the HelioDash image of this version: bump it with each
 # HelioDash release.
-version: "0.11.0"
+version: "0.12.0"
 slug: heliodash
 description: >-
   Local solar dashboard and MQTT bridge for inverters, batteries and meters
@@ -13,9 +13,17 @@ arch:
 image: ghcr.io/gorbyo/heliodash
 startup: application
 boot: auto
+# The panel in Home Assistant's sidebar, with Home Assistant's login: an
+# administrator gets full access, any other user a guest's.
+ingress: true
+ingress_port: 8080
+panel_icon: mdi:solar-power-variant
+panel_title: HelioDash
+panel_admin: false
+# The same panel for a phone or a browser outside Home Assistant, with
+# HelioDash's own password. Turn it off in Network when the sidebar is enough.
 ports:
   8080/tcp: 8080
-webui: http://[HOST]:[PORT:8080]/
 watchdog: http://[HOST]:[PORT:8080]/healthz
 # Serial adapters (USB to RS485, CH340, ...) under /dev/serial/by-id.
 uart: true

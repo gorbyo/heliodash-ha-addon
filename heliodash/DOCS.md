@@ -11,8 +11,19 @@ Home Assistant.
    they are not there yet. HelioDash works without them, but Home Assistant
    then gets no entities.
 2. Install HelioDash from this repository and start it.
-3. Open the web UI (port 8080), set the panel password and add your devices
-   in **Settings**.
+3. Open **HelioDash** in the sidebar and add your devices in **Settings**.
+
+## Access
+
+In the sidebar HelioDash uses Home Assistant's login: an administrator of
+Home Assistant gets full access, any other user sees the panel as a guest,
+without settings or controls. This needs Supervisor 2026.10.4 or later;
+with an older one every user is a guest.
+
+The panel is also on port 8080, for a phone or a browser outside Home
+Assistant. There it asks for HelioDash's own password, set by the first
+visitor, so open it and set the password soon, or turn the port off in the
+add-on's **Network** settings.
 
 ## MQTT
 

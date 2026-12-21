@@ -1,0 +1,31 @@
+name: HelioDash
+# The add-on runs the HelioDash image of this version: bump it with each
+# HelioDash release.
+version: "0.11.0"
+slug: heliodash
+description: >-
+  Local solar dashboard and MQTT bridge for inverters, batteries and meters
+  over Modbus RTU, Modbus TCP and Bluetooth
+url: https://github.com/gorbyo/heliodash
+arch:
+  - aarch64
+  - amd64
+image: ghcr.io/gorbyo/heliodash
+startup: application
+boot: auto
+ports:
+  8080/tcp: 8080
+webui: http://[HOST]:[PORT:8080]/
+watchdog: http://[HOST]:[PORT:8080]/healthz
+# Serial adapters (USB to RS485, CH340, ...) under /dev/serial/by-id.
+uart: true
+# Bluetooth BMS through the host's BlueZ.
+host_dbus: true
+# The broker of the Mosquitto add-on, used while HelioDash's config names no
+# broker of its own.
+services:
+  - mqtt:want
+# history.db is SQLite in WAL mode: stop the add-on for a consistent backup.
+backup: cold
+options: {}
+schema: {}

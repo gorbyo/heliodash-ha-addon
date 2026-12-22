@@ -12,3 +12,12 @@ Repositories**: `https://github.com/gorbyo/heliodash-ha-addon`, then install
 
 Needs Home Assistant OS or Supervised on amd64 or aarch64. With Home
 Assistant Container, run the HelioDash image with Docker instead.
+
+## License
+
+The files of this repository are under Apache-2.0, see [LICENSE](LICENSE).
+HelioDash itself, which the add-on runs as a ready image, has its own
+license. Releases up to 0.13.3 are under Apache-2.0. Later ones are under
+[AGPL-3.0-only](https://github.com/gorbyo/heliodash/blob/dev/LICENSE) or a
+separate
+[commercial license](https://github.com/gorbyo/heliodash/blob/dev/COMMERCIAL.md).

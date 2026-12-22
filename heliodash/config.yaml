@@ -1,7 +1,7 @@
 name: HelioDash
 # The add-on runs the HelioDash image of this version: bump it with each
 # HelioDash release.
-version: "0.14.0"
+version: "0.15.0"
 slug: heliodash
 description: >-
   Local solar dashboard and MQTT bridge for inverters, batteries and meters

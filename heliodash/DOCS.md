@@ -30,14 +30,14 @@ the sidebar is enough.
 
 While HelioDash's config names no broker, it connects to the broker that
 Home Assistant offers, such as the Mosquitto add-on, with that add-on's
-credentials. Nothing needs to be set. A broker named in **Settings → MQTT**
-takes over.
+credentials. Nothing needs to be set. A broker named in **Settings → MQTT and
+Home Assistant** takes over.
 
 ## Dashboard
 
-In **HA config** an administrator can create a dashboard in Home Assistant,
-*Solar station*, with a view of the system and of each device. HelioDash
-uses the entity IDs Home Assistant has, and keeps the dashboard up to date
+In **Settings → MQTT and Home Assistant** an administrator can create a
+dashboard in Home Assistant, *Solar station*, with a view of the system and
+of each device. HelioDash uses the entity IDs Home Assistant has, and keeps the dashboard up to date
 while its panel is open. Changes made to it in Home Assistant are
 overwritten: for a dashboard of your own, take a copy of it. Deleting it in
 Home Assistant stops the updates.
@@ -67,7 +67,8 @@ code /addon_configs/*_heliodash/config.yaml
 
 The SSH add-ons see it at the same path. They go
 into Home Assistant's backups; the add-on stops for the backup, so that the
-history database is consistent.
+history database is consistent. HelioDash can also save the settings, profiles
+and history in one file and restore it, in **Settings → General → Backup**.
 
 ## More
 
